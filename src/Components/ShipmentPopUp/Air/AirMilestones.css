@@ -1,0 +1,10 @@
+.MuiAccordion-heading {
+  min-height: 50px !important;
+}
+.MuiAccordionSummary-content,
+.MuiPaper-root {
+  margin: 0px !important;
+}
+.MuiAccordionSummary-gutters {
+  min-height: 40px !important;
+}

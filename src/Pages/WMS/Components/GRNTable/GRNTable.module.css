@@ -1,0 +1,8 @@
+.grnCards {
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  /* padding: 2vh; */
+  padding: 0px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

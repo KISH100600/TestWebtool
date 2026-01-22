@@ -1,0 +1,17 @@
+.legLevelTable::-webkit-scrollbar {
+  height: 7px !important;
+}
+
+.legLevelTable:hover::-webkit-scrollbar {
+  height: 10px !important;
+  cursor: pointer !important;
+}
+
+.routeContainer::-webkit-scrollbar {
+  height: 5px !important;
+}
+
+.routeContainer:hover::-webkit-scrollbar {
+  height: 8px !important;
+  cursor: pointer !important;
+}

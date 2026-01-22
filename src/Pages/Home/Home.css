@@ -1,0 +1,3 @@
+.mainContainer::-webkit-scrollbar {
+  display: none;
+}

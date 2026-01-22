@@ -1,0 +1,14 @@
+.search-input::placeholder {
+  font-family: Roboto !important;
+  font-weight: 400;
+  font-size: 14px !important;
+  line-height: 19px;
+  letter-spacing: 1%;
+  color: #acb8c4;
+}
+.search-input:focus,
+.search-input:focus-within,
+.search-input.ant-input-focused {
+  border-color: #e7eaf0 !important;
+  box-shadow: none !important;
+}
